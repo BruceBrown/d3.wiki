@@ -63,4 +63,4 @@ pub fn configure(
     Ok(Some(sender))
 }
 ```
-That's it for the coordinator, but what about Alice? Now we're ready to implement Alice.
+That's it for the coordinator, but what about Alice? Now we're ready to implement [Alice](https://github.com/BruceBrown/d3/wiki/Alice-handles-the-web-traffic).
