@@ -63,3 +63,4 @@ pub fn configure(
     Ok(Some(sender))
 }
 ```
+That's it for the coordinator, but what about Alice? Now we're ready to implement Alice.
