@@ -39,4 +39,4 @@ and finally, when we wake up, shutdown the network and server
     executor::stop_server();
 }
 ```
-That's it. Well, we still have to talk about Alice, let's start [here](https://github.com/BruceBrown/d3/wiki/Alice-handles-the-web-traffic)
+That's it. Well, we still have to talk about Alice, let's start [here](https://github.com/BruceBrown/d3/wiki/The-Alice-Service)
